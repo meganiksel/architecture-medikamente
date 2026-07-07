@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" agent="Claude Code" version="25.0.3">
+  <diagram name="C1 Context TO-BE (MVP)" id="c4-context-tobe-mvp">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="4440" pageHeight="1700" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <object placeholders="1" c4Name="Платформа Медикаменте" c4Application="целевое состояние MVP" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="B-platform">
+          <mxCell style="rounded=1;fontSize=13;whiteSpace=wrap;html=1;dashed=1;arcSize=8;fillColor=none;strokeColor=#666666;fontColor=#333333;labelBackgroundColor=none;align=left;verticalAlign=bottom;spacing=10;dashPattern=8 4;metaEdit=1;perimeter=rectanglePerimeter;connectable=0;absoluteArcSize=1;" parent="1" vertex="1">
+            <mxGeometry x="450" y="20" width="3480" height="1600" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Прикладные системы" c4Application="Applied services" label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="B-app">
+          <mxCell style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=10;fillColor=none;strokeColor=#0D5091;fontColor=#0D5091;labelBackgroundColor=none;align=left;verticalAlign=bottom;spacing=8;dashPattern=8 4;metaEdit=1;perimeter=rectanglePerimeter;connectable=0;absoluteArcSize=1;" parent="1" vertex="1">
+            <mxGeometry x="510" y="90" width="3360" height="470" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Слой безопасности и приватности (Privacy by Design)" c4Application="Security and Privacy" label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="B-sec">
+          <mxCell style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=10;fillColor=none;strokeColor=#3F3463;fontColor=#3F3463;labelBackgroundColor=none;align=left;verticalAlign=bottom;spacing=8;dashPattern=8 4;metaEdit=1;perimeter=rectanglePerimeter;connectable=0;absoluteArcSize=1;" parent="1" vertex="1">
+            <mxGeometry x="510" y="600" width="3360" height="470" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Аналитическая платформа" c4Application="Analytics" label="&lt;font style=&quot;font-size: 14px&quot;&gt;&lt;b&gt;&lt;div style=&quot;text-align: left&quot;&gt;%c4Name%&lt;/div&gt;&lt;/b&gt;&lt;/font&gt;&lt;div style=&quot;text-align: left&quot;&gt;[%c4Application%]&lt;/div&gt;" id="B-analytics">
+          <mxCell style="rounded=1;fontSize=12;whiteSpace=wrap;html=1;dashed=1;arcSize=10;fillColor=none;strokeColor=#145C36;fontColor=#145C36;labelBackgroundColor=none;align=left;verticalAlign=bottom;spacing=8;dashPattern=8 4;metaEdit=1;perimeter=rectanglePerimeter;connectable=0;absoluteArcSize=1;" parent="1" vertex="1">
+            <mxGeometry x="510" y="1110" width="3360" height="470" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Name="Пациент" c4Type="Person" c4Description="Внешний пользователь, работает через ЛК" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-patient">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#f0f0f0;strokeColor=#4D4D4D;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="40" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Сотрудник ресепшена" c4Type="Person" c4Description="Записи, контракты, напоминания" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-reception">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#06315C;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="240" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Врач" c4Type="Person" c4Description="Ведёт приём и медкарту" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-doctor">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#06315C;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="440" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Кассир" c4Type="Person" c4Description="Приём оплат на кассе" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-cashier">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#06315C;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="640" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Бухгалтер" c4Type="Person" c4Description="Сверка платежей, отчётность" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-bookkeeper">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#06315C;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="840" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Кладовщик" c4Type="Person" c4Description="Учёт ТМЦ и закупки" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-warehouse">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#06315C;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="1040" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Аналитик" c4Type="Person" c4Description="BI-отчёты на витринах" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-analyst">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#06315C;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="1240" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Офицер ИБ (DPO)" c4Type="Person" c4Description="Аудит доступа, расследования" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="P-security">
+          <mxCell style="html=1;fontSize=11;dashed=0;whiteSpace=wrap;fillColor=#dae8fc;strokeColor=#06315C;fontColor=#000000;shape=mxgraph.c4.person2;align=center;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="60" y="1440" width="200" height="150" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Name="Портал клиента (ЛК)" c4Type="Software System" c4Description="Самозапись, свои данные, согласия" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-portal-client">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="570" y="160" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Портал ресепшена" c4Type="Software System" c4Description="Портал сотрудника: записи, напоминания" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-portal-reception">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="1350" y="160" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Appointment Service" c4Type="Software System" c4Description="Записи и расписания (Operational)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-appointment">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2130" y="160" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="CRM" c4Type="Software System" c4Description="Клиенты, договоры, реестр согласий (Identity)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-crm">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2910" y="160" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="EHR Service" c4Type="Software System" c4Description="Электронная медкарта (Medical, C3)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-ehr">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="570" y="350" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Payment Service" c4Type="Software System" c4Description="Платёжный шлюз (Financial), PAN не хранится" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-payment">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="1350" y="350" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Lab Integration Service" c4Type="Software System" c4Description="Интеграция с лабораторией по API" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-lab">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2130" y="350" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Notification Service" c4Type="Software System" c4Description="Уведомления: e-mail/SMS/push, без ПДн" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-notification">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#dae8fc;fontColor=#000000;align=center;arcSize=10;strokeColor=#0D5091;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2910" y="350" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Name="API Gateway Kong + WAF" c4Type="Software System" c4Description="Единая точка входа, OPA policy-as-code, deny by default" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-gateway">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="570" y="680" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="IAM Keycloak" c4Type="Software System" c4Description="OIDC/OAuth2, RBAC + ABAC, MFA" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-keycloak">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="1350" y="680" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Consent Management" c4Type="Software System" c4Description="Реестр согласий и правовых оснований" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-consent">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2130" y="680" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Tokenization / Crypto (Vault + KMS)" c4Type="Software System" c4Description="Секреты, ключи, токенизация, КриптоПро" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-vault">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2910" y="680" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Data Catalog (OpenMetadata)" c4Type="Software System" c4Description="Теги C0-C3, retention, Data Lineage" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-catalog">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="570" y="880" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Audit Service" c4Type="Software System" c4Description="Журнал доступа к данным (append-only)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-audit">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="1350" y="880" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="SIEM/UEBA (Wazuh) + DLP" c4Type="Software System" c4Description="Выявление нетипичных действий и утечек" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-siem">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2130" y="880" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Мониторинг и алертинг" c4Type="Software System" c4Description="VictoriaMetrics + Alertmanager + Grafana" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-monitor">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#e1d5e7;fontColor=#000000;align=center;arcSize=10;strokeColor=#3F3463;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2910" y="880" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Name="Движок классификации данных" c4Type="Software System" c4Description="Автотегирование на входе, deny by default" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-classifier">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#d5e8d4;fontColor=#000000;align=center;arcSize=10;strokeColor=#145C36;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="570" y="1190" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Data Lake (MinIO)" c4Type="Software System" c4Description="bronze / silver / gold, SSE-шифрование" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-datalake">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#d5e8d4;fontColor=#000000;align=center;arcSize=10;strokeColor=#145C36;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="1350" y="1190" width="260" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="DWH ClickHouse" c4Type="Software System" c4Description="Витрины, row/column-level security" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-clickhouse">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#d5e8d4;fontColor=#000000;align=center;arcSize=10;strokeColor=#145C36;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2130" y="1190" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="BI Superset + ML" c4Type="Software System" c4Description="Отчёты и обучение моделей на gold" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="S-bi">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#d5e8d4;fontColor=#000000;align=center;arcSize=10;strokeColor=#145C36;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="2910" y="1190" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <mxCell id="N-note" value="Аналитический контур работает только на псевдонимизированных (silver) и обезличенных (gold) данных" style="text;html=1;align=center;verticalAlign=middle;fontSize=13;fontColor=#145C36;fontStyle=2;whiteSpace=wrap;" parent="1" vertex="1">
+          <mxGeometry x="570" y="1400" width="1800" height="40" as="geometry" />
+        </mxCell>
+
+        <object placeholders="1" c4Name="Лаборатория" c4Type="External System" c4Description="Внешняя лаборатория анализов" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-lab">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="40" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="PSP (эквайринг)" c4Type="External System" c4Description="Платёжный провайдер, PCI DSS" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-psp">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="240" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="ОФД" c4Type="External System" c4Description="Оператор фискальных данных (54-ФЗ)" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-ofd">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="440" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="СМС / e-mail шлюз" c4Type="External System" c4Description="Провайдер уведомлений" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-sms">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="640" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="Банк" c4Type="External System" c4Description="Зарплатный проект" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-bank">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="840" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="ФНС / СФР" c4Type="External System" c4Description="Госорганы через оператора ЭДО" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-fns">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="1040" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="1С:Бухгалтерия" c4Type="External System" c4Description="Legacy-контур, клиент-серверный режим" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-1c-buh">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="1240" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Name="1С:Торговля и склад" c4Type="External System" c4Description="Legacy-контур, учёт ТМЦ" label="&lt;font style=&quot;font-size: 16px&quot;&gt;&lt;b&gt;%c4Name%&lt;/b&gt;&lt;/font&gt;&lt;div&gt;[%c4Type%]&lt;/div&gt;&lt;br&gt;&lt;div&gt;&lt;font style=&quot;font-size: 11px&quot;&gt;&lt;font color=&quot;#333333&quot;&gt;%c4Description%&lt;/font&gt;&lt;/div&gt;" id="E-1c-sklad">
+          <mxCell style="rounded=1;whiteSpace=wrap;html=1;labelBackgroundColor=none;fillColor=#f0f0f0;fontColor=#000000;align=center;arcSize=10;strokeColor=#4D4D4D;metaEdit=1;resizable=0;" parent="1" vertex="1">
+            <mxGeometry x="4080" y="1440" width="240" height="120" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS TLS 1.3" c4Description="Запись на приём, просмотр своих данных" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E1">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-patient" target="S-portal-client" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS, OIDC" c4Description="Управление записями, контракты" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E2">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-reception" target="S-portal-reception" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS, OIDC" c4Description="Ведение приёма и медкарты" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E3">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-doctor" target="S-portal-reception" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS, OIDC" c4Description="Приём оплаты на кассе" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E4">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-cashier" target="S-payment" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS, OIDC" c4Description="Сверка платежей и отчётность" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E5">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-bookkeeper" target="S-payment" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="клиент 1С" c4Description="Учёт ТМЦ и закупки" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E6">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-warehouse" target="E-1c-sklad" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="BI-отчёты на витринах gold" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E7">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-analyst" target="S-bi" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS" c4Description="Аудит доступа, расследования" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E8">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="P-security" target="S-siem" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS TLS 1.3" c4Description="API-вызовы через шлюз" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E9">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-portal-client" target="S-gateway" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="HTTPS TLS 1.3" c4Description="API-вызовы через шлюз" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E10">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-portal-reception" target="S-gateway" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS" c4Description="Маршрутизация к сервисам" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E11">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="S-gateway" target="S-portal-client" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS, REST" c4Description="Записи и расписания" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E12">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-gateway" target="S-appointment" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS, REST" c4Description="Клиенты и согласия" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E13">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-gateway" target="S-crm" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS, REST" c4Description="Медкарта (ABAC: лечащий врач)" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E14">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.25;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="S-gateway" target="S-ehr" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS, REST" c4Description="Платежи" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E15">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-gateway" target="S-payment" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS, REST" c4Description="Заказы анализов" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E16">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-gateway" target="S-lab" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="OIDC" c4Description="Проверка токена, RBAC/ABAC" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E17">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-gateway" target="S-keycloak" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="аудит" c4Description="События доступа" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E18">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-gateway" target="S-audit" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="REST" c4Description="Фиксация согласий" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E19">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-crm" target="S-consent" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS" c4Description="Токенизация PII/PHI" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E20">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-ehr" target="S-vault" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS" c4Description="Токен карты" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E21">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-payment" target="S-vault" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Type="Relationship" c4Technology="mTLS, OAuth2" c4Description="Заказ и результаты анализов" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E22">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-lab" target="E-lab" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="TLS 1.3" c4Description="Проведение оплаты" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E23">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-payment" target="E-psp" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="ГОСТ TLS" c4Description="Фискализация (54-ФЗ)" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E24">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-payment" target="E-ofd" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="Kafka, mTLS" c4Description="Проводки платежей" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E25">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-payment" target="E-1c-buh" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="TLS" c4Description="Отправка уведомлений" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E26">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-notification" target="E-sms" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="ГОСТ TLS" c4Description="Зарплатный проект" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E27">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="E-1c-buh" target="E-bank" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="ГОСТ TLS, ЭП" c4Description="Отчётность" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E28">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="E-1c-buh" target="E-fns" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="обмен 1С" c4Description="Обмен документами" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E29">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="E-1c-sklad" target="E-1c-buh" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+
+        <object placeholders="1" c4Type="Relationship" c4Technology="Kafka, CDC" c4Description="Выгрузка данных в аналитику" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E30">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="S-crm" target="S-classifier" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="теги C0-C3" c4Description="Классифицированные данные" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E31">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-classifier" target="S-datalake" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="ETL Airflow" c4Description="Обезличенные витрины (gold)" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E32">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-datalake" target="S-clickhouse" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="SQL" c4Description="Витрины для отчётов и ML" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E33">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;" parent="1" source="S-clickhouse" target="S-bi" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+        <object placeholders="1" c4Type="Relationship" c4Technology="REST" c4Description="Регистрация тегов и lineage" label="&lt;div style=&quot;text-align: center&quot;&gt;&lt;b&gt;%c4Description%&lt;/b&gt;&lt;/div&gt;&lt;div style=&quot;text-align: center&quot;&gt;[%c4Technology%]&lt;/div&gt;" id="E34">
+          <mxCell style="endArrow=blockThin;html=1;fontSize=11;fontColor=#404040;labelBackgroundColor=#ffffff;strokeWidth=1.5;endFill=1;strokeColor=#666666;metaEdit=1;endSize=12;edgeStyle=orthogonalEdgeStyle;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="S-classifier" target="S-catalog" edge="1">
+            <mxGeometry relative="1" as="geometry" />
+          </mxCell>
+        </object>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
